@@ -136,3 +136,33 @@
     overflow-wrap: anywhere;
     color: var(--gray-800);
 }
+
+/* Phones: achievement lines as a list with a hanging indent, so wrapped text lines up
+   under the words instead of under the trophy, and a little space between items */
+@media (max-width: 700px) {
+    .publication-entry .publication-note {
+        position: relative;
+        margin-top: 4px;
+        padding-left: 20px;
+    }
+
+    .publication-entry .publication-note::before {
+        content: "\203A";
+        position: absolute;
+        left: 4px;
+        top: 0;
+        font-style: normal;
+        font-weight: 700;
+    }
+
+    .publication-entry .publication-note.note-award::before {
+        content: none;
+    }
+
+    .publication-entry .publication-note .note-icon {
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-style: normal;
+    }
+}
