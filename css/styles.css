@@ -1599,10 +1599,6 @@ sup.pub-mark-circled::before {
 
 /* Mobile font size overrides - must come after all base rules to ensure they take precedence */
 @media (max-width: 1200px) {
-    .publication-entry .publication-title,
-    .publication-entry .publication-authors,
-    .publication-entry .publication-venue,
-    .publication-entry .publication-note,
     .recognition-text,
     .media-title,
     .media-source,

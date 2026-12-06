@@ -1,0 +1,138 @@
+/* Publication entries (Publications page only, all screen sizes). */
+
+.publication-entry {
+    padding: 16px 0;
+}
+
+.publication-entry p,
+.publication-entry .publication-title,
+.publication-entry .publication-authors,
+.publication-entry .publication-venue,
+.publication-entry .publication-note {
+    margin: 0;
+}
+
+.publication-entry .publication-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #111827;
+}
+
+.publication-entry .publication-authors {
+    margin-top: 2px;
+    font-size: 14.5px;
+    line-height: 1.4;
+    color: var(--gray-700);
+}
+
+/* My name: bold with a cobalt underline */
+.publication-entry .publication-authors strong {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--primary-blue);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+}
+
+/* "N more authors": cobalt with a dashed underline; the typed-out names turn gray */
+.authors-more {
+    color: var(--primary-blue);
+    cursor: pointer;
+    text-decoration: underline dashed;
+    text-decoration-color: var(--primary-blue);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.authors-more.is-expanded {
+    color: inherit;
+    text-decoration-color: currentColor;
+}
+
+.authors-more:focus-visible {
+    outline: 2px solid var(--primary-blue);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* Venue: italic name, year outside the italics */
+.publication-entry .publication-venue {
+    margin-top: 1px;
+    font-size: 14.5px;
+    line-height: 1.4;
+    font-style: normal;
+}
+
+.publication-entry .publication-venue i {
+    font-style: italic;
+}
+
+.publication-entry .publication-note {
+    margin-top: 1px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Small uppercase outline buttons */
+.publication-entry .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.publication-entry .links .pub-link {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 8px;
+    background: var(--white);
+    color: var(--primary-blue);
+    border: 1px solid var(--primary-blue);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: none;
+    transform: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.publication-entry .links .pub-link:hover,
+.publication-entry .links .pub-link.active {
+    background: var(--primary-blue);
+    color: var(--white);
+    border-color: var(--primary-blue);
+    box-shadow: none;
+    transform: none;
+}
+
+/* Abstract / BibTeX box */
+.pub-panel {
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: #f9fafb;
+    border-left: 3px solid #c7d2fe;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--gray-700);
+}
+
+.pub-panel[hidden] {
+    display: none;
+}
+
+.pub-panel pre {
+    margin: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: var(--gray-800);
+}
