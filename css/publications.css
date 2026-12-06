@@ -87,8 +87,8 @@
     margin: 0;
     padding: 2px 8px;
     background: var(--white);
-    color: var(--primary-blue);
-    border: 1px solid var(--primary-blue);
+    color: var(--gray-700);
+    border: 1px solid var(--gray-700);
     border-radius: 4px;
     font-family: inherit;
     font-size: 11.5px;
